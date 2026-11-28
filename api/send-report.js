@@ -165,7 +165,7 @@ export default async function handler(req, res) {
     <p style="margin:10px 0 0;font-size:11px;color:#96969E;">ou copiez ce lien : <a href="https://calendly.com/sandrine-darrieu/meeting-chic-ouf" style="color:#A78BFA;">calendly.com/sandrine-darrieu/meeting-chic-ouf</a></p>
   </div>
   <div style="padding:16px 32px;border-top:1px solid #F0EDE8;text-align:center;">
-    <p style="margin:0;font-size:11px;color:#AAAAAA;"><span style="color:#2D1F6E;font-weight:700;">CHIC</span> <span style="color:#F59E0B;">·</span> <span style="color:#7B5CF0;font-weight:700;">OUF</span> · Sandrine Darrieu · Consultante en transformation digitale & Product Builder · Brunoy, Île-de-France et à distance partout en France</p>
+    <p style="margin:0;font-size:11px;color:#AAAAAA;"><span style="color:#2D1F6E;font-weight:700;">CHIC</span> <span style="color:#F59E0B;">·</span> <span style="color:#7B5CF0;font-weight:700;">OUF</span> · Sandrine Darrieu · Consultante en transformation digitale & Product Builder · Trouville-sur-Mer, Normandie et à distance partout en France</p>
     <p style="margin:4px 0 0;font-size:11px;color:#AAAAAA;">📧 contact@chicouf.pro · 📞 07 56 92 59 84 · 🌐 <a href="https://www.chicouf.pro/" style="color:#7B5CF0;text-decoration:none;">www.chicouf.pro</a></p>
     <p style="margin:8px 0 0;font-size:10px;color:#BBBBBB;line-height:1.5;">Vous recevez cet email suite à votre demande d'audit sur www.chicouf.pro. Vous ne souhaitez pas être recontacté(e) ou plus recevoir d'emails de notre part ? Répondez simplement "STOP" à cet email, ou consultez notre <a href="https://www.chicouf.pro/politique-confidentialite.html" style="color:#8A8A8A;">politique de confidentialité</a>.</p>
   </div>
