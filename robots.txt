@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /espace-commercial.html
+Disallow: /admin-commerciaux.html
+Disallow: /connexion.html
+Disallow: /definir-mot-de-passe.html
+Disallow: /rapport
+
+Sitemap: https://www.chicouf.pro/sitemap.xml
